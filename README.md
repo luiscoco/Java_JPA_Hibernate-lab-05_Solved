@@ -147,7 +147,7 @@ SHOW CREATE TABLE Department;
 
 ## 3. How to Run the Application in VSCode
 
-Open the Terminal Window in VSCode and execute this commandÑ
+Open the Terminal Window in VSCode and execute this command:
 
 ```
 mvn -q -DskipTests exec:java
