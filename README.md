@@ -145,6 +145,18 @@ SHOW CREATE TABLE Company;
 SHOW CREATE TABLE Department;
 ```
 
-## 3. Application Output (MySQL database)
+## 3. How to Run the Application in VSCode
+
+Open the Terminal Window in VSCode and execute this commandÑ
+
+```
+mvn -q -DskipTests exec:java
+```
+
+<img width="1919" height="1021" alt="image" src="https://github.com/user-attachments/assets/fc9befe2-f35f-4427-be68-bf58dcc36b8a" />
+
+## 4. Application Output (MySQL database)
 
 <img width="1918" height="1013" alt="image" src="https://github.com/user-attachments/assets/6d6247f1-4174-458f-98bc-b06224b5f331" />
+
+
